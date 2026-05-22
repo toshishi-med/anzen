@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>労働衛生コンサルタント試験｜関連法令 完全学習ガイド</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;700&display=swap');
+
+  :root {
+    --navy: #1a2744;
+    --navy-mid: #2c3e6b;
+    --accent: #c0392b;
+    --accent-light: #e8a89e;
+    --gold: #b8860b;
+    --gold-light: #f5e6b0;
+    --bg: #f8f6f0;
+    --card-bg: #ffffff;
+    --text: #2d2d2d;
+    --text-sub: #666;
+    --border: #ddd;
+    --pink: #F7CACA;
+    --pink-light: #FDE8E8;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Noto Sans JP', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.8;
+    font-size: 14px;
+  }
+
+  /* HEADER */
+  header {
+    background: var(--navy);
+    color: white;
+    padding: 40px 24px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  header::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 200px; height: 200px;
+    border-radius: 50%;
+    background: rgba(192,57,43,0.15);
+  }
+  header::after {
+    content: '';
+    position: absolute;
+    bottom: -40px; left: 40px;
+    width: 120px; height: 120px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.04);
+  }
+  .header-label {
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--accent-light);
+    margin-bottom: 8px;
+  }
+  header h1 {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 12px;
+  }
+  .header-sub {
+    font-size: 12px;
+    color: rgba(255,255,255,0.6);
+  }
+
+  /* NAV TABS */
+  .tab-nav {
+    display: flex;
+    overflow-x: auto;
+    background: var(--navy-mid);
+    gap: 0;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .tab-nav::-webkit-scrollbar { display: none; }
+  .tab-btn {
+    flex-shrink: 0;
+    padding: 12px 18px;
+    font-size: 12px;
+    font-weight: 500;
+    color: rgba(255,255,255,0.6);
+    background: none;
+    border: none;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    transition: all 0.2s;
+    white-space: nowrap;
+    font-family: 'Noto Sans JP', sans-serif;
+  }
+  .tab-btn.active, .tab-btn:hover {
+    color: white;
+    border-bottom-color: var(--accent);
+  }
+
+  /* MAIN */
+  main { padding: 20px 16px 60px; max-width: 800px; margin: 0 auto; }
+
+  .tab-content { display: none; }
+  .tab-content.active { display: block; }
+
+  /* SECTION */
+  .section {
+    margin-bottom: 24px;
+  }
+  .section-title {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--navy);
+    border-left: 4px solid var(--accent);
+    padding-left: 12px;
+    margin-bottom: 14px;
+    margin-top: 24px;
+  }
+
+  /* CARD */
+  .card {
+    background: var(--card-bg);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin-bottom: 12px;
+    border: 1px solid var(--border);
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+  }
+  .card-title {
+    font-weight: 700;
+    font-size: 13px;
+    color: var(--navy);
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .badge {
+    display: inline-block;
+    font-size: 10px;
+    padding: 2px 8px;
+    border-radius: 20px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+  .badge-red { background: #fde8e8; color: var(--accent); }
+  .badge-navy { background: #e8ebf5; color: var(--navy); }
+  .badge-gold { background: var(--gold-light); color: var(--gold); }
+  .badge-green { background: #e8f5e9; color: #2e7d32; }
+
+  ul.check-list {
+    list-style: none;
+    padding: 0;
+  }
+  ul.check-list li {
+    padding: 5px 0 5px 22px;
+    position: relative;
+    font-size: 13px;
+    border-bottom: 1px solid #f5f5f5;
+    line-height: 1.6;
+  }
+  ul.check-list li:last-child { border-bottom: none; }
+  ul.check-list li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-size: 11px;
+    top: 7px;
+  }
+  ul.check-list li.important::before { content: '★'; color: var(--gold); }
+
+  /* EXAM TABLE */
+  .exam-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+    margin-top: 8px;
+  }
+  .exam-table th {
+    background: var(--navy);
+    color: white;
+    padding: 8px 10px;
+    text-align: left;
+    font-weight: 500;
+  }
+  .exam-table td {
+    padding: 8px 10px;
+    border-bottom: 1px solid #eee;
+    vertical-align: top;
+  }
+  .exam-table tr:nth-child(even) td { background: #fafafa; }
+  .exam-table tr:hover td { background: #f0f4ff; }
+
+  /* NUMBER BOX */
+  .num-box {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px; height: 22px;
+    border-radius: 50%;
+    background: var(--navy);
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-right: 8px;
+  }
+
+  /* HIGHLIGHT BOX */
+  .highlight-box {
+    background: var(--pink-light);
+    border-left: 4px solid var(--pink);
+    padding: 14px 16px;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 12px;
+    font-size: 13px;
+  }
+  .highlight-box.gold {
+    background: var(--gold-light);
+    border-left-color: var(--gold);
+  }
+  .highlight-box.navy {
+    background: #e8ebf5;
+    border-left-color: var(--navy);
+  }
+  .highlight-box strong {
+    display: block;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+    color: var(--navy);
+    opacity: 0.7;
+  }
+
+  /* TIMELINE */
+  .timeline { position: relative; padding-left: 24px; }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 8px; top: 0; bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--accent), var(--navy));
+  }
+  .timeline-item {
+    position: relative;
+    margin-bottom: 18px;
+    padding: 14px 16px;
+    background: var(--card-bg);
+    border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -20px; top: 18px;
+    width: 12px; height: 12px;
+    border-radius: 50%;
+    background: var(--accent);
+    border: 2px solid white;
+  }
+  .timeline-period {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--accent);
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+  }
+  .timeline-title {
+    font-weight: 700;
+    font-size: 13px;
+    color: var(--navy);
+    margin-bottom: 6px;
+  }
+  .timeline-desc {
+    font-size: 12px;
+    color: var(--text-sub);
+    line-height: 1.7;
+  }
+
+  /* Q&A */
+  .qa-item {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin-bottom: 10px;
+    overflow: hidden;
+  }
+  .qa-q {
+    background: var(--navy);
+    color: white;
+    padding: 12px 16px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .qa-q::after { content: '▾'; font-size: 12px; }
+  .qa-a {
+    padding: 14px 16px;
+    font-size: 13px;
+    background: white;
+    color: var(--text);
+    line-height: 1.8;
+    display: none;
+  }
+  .qa-item.open .qa-a { display: block; }
+  .qa-item.open .qa-q::after { content: '▴'; }
+
+  /* MEMO BOX */
+  .memo {
+    background: #fff9e6;
+    border: 1px dashed var(--gold);
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 12px;
+    color: #6b5300;
+    margin-bottom: 12px;
+  }
+  .memo::before { content: '📝 '; }
+
+  /* GRID */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+  @media(max-width: 500px) { .grid-2 { grid-template-columns: 1fr; } }
+
+  .stat-box {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px;
+    text-align: center;
+  }
+  .stat-num {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--navy);
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+  .stat-label { font-size: 11px; color: var(--text-sub); }
+
+  /* TAG */
+  .tag {
+    display: inline-block;
+    background: #e8ebf5;
+    color: var(--navy-mid);
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    margin: 2px;
+  }
+
+  /* SCROLL TO TOP */
+  .back-top {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 12px;
+    color: var(--text-sub);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-label">Study Guide 2024–2025</div>
+  <h1>労働衛生コンサルタント試験<br>関連法令 完全学習ガイド</h1>
+  <div class="header-sub">osh-management.com 柳川サイト準拠｜産業医向けまとめ</div>
+</header>
+
+<div class="tab-nav">
+  <button class="tab-btn active" onclick="switchTab('overview', this)">📊 試験概要</button>
+  <button class="tab-btn" onclick="switchTab('topics', this)">📋 出題テーマ</button>
+  <button class="tab-btn" onclick="switchTab('points', this)">⭐ 覚えるべき重要事項</button>
+  <button class="tab-btn" onclick="switchTab('plan', this)">📅 学習計画</button>
+  <button class="tab-btn" onclick="switchTab('oral', this)">🎤 口述対策</button>
+</div>
+
+<main>
+
+<!-- ===== TAB 1: 試験概要 ===== -->
+<div class="tab-content active" id="tab-overview">
+
+  <div class="section">
+    <div class="section-title">試験の基本構造</div>
+
+    <div class="grid-2">
+      <div class="stat-box">
+        <div class="stat-num">15</div>
+        <div class="stat-label">関連法令 問題数（択一式）</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">60%</div>
+        <div class="stat-label">総合合格ライン（各科40%以上）</div>
+      </div>
+    </div>
+
+    <div class="highlight-box navy">
+      <strong>医師の場合の受験戦略</strong>
+      医師免許があれば「労働衛生一般（30問）」と「健康管理（記述式）」が免除。
+      <strong>関連法令15問のみ</strong>の受験が可能。難易度は 一般 ＜ 法令 ＜＜ 記述 の順。
+      関連法令だけに集中できるが、法令は細かい数字・要件が問われる難関科目。
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span class="num-box">1</span>試験形式と合否基準</div>
+      <ul class="check-list">
+        <li>択一式・60分・15問（5肢択一）</li>
+        <li>合格ライン：9問以上正解（60%）が目安</li>
+        <li>各科目で40%以上必須（1科目でも4/15未満で不合格）</li>
+        <li>筆記合格率は約50%、口述合格率は約60%（近年低下傾向）</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">2021年 関連法令 出題一覧</div>
+    <div class="memo">柳川先生のサイト(osh-management.com)に全問解説あり。まず一覧で全体像を掴む。</div>
+
+    <table class="exam-table">
+      <tr>
+        <th>問</th>
+        <th>テーマ</th>
+        <th>重要度</th>
+      </tr>
+      <tr><td>問1</td><td>事業場の安全衛生管理体制</td><td><span class="badge badge-red">超頻出</span></td></tr>
+      <tr><td>問2</td><td>労働者への周知義務（産業医の業務内容等）</td><td><span class="badge badge-red">超頻出</span></td></tr>
+      <tr><td>問3</td><td>安衛法に基づく健康診断</td><td><span class="badge badge-red">超頻出</span></td></tr>
+      <tr><td>問4</td><td>特別教育の対象となる業務</td><td><span class="badge badge-navy">頻出</span></td></tr>
+      <tr><td>問5</td><td>機械等に関する規制</td><td><span class="badge badge-navy">頻出</span></td></tr>
+      <tr><td>問6</td><td>有機溶剤業務・作業環境測定</td><td><span class="badge badge-red">超頻出</span></td></tr>
+      <tr><td>問7</td><td>安衛則に基づく衛生基準</td><td><span class="badge badge-navy">頻出</span></td></tr>
+      <tr><td>問8</td><td>有機溶剤中毒予防規則</td><td><span class="badge badge-red">超頻出</span></td></tr>
+      <tr><td>問9</td><td>鉛中毒予防規則による健康診断</td><td><span class="badge badge-navy">頻出</span></td></tr>
+      <tr><td>問10</td><td>特定化学物質障害予防規則</td><td><span class="badge badge-red">超頻出</span></td></tr>
+      <tr><td>問11</td><td>高気圧作業安全衛生規則</td><td><span class="badge badge-gold">やや頻出</span></td></tr>
+      <tr><td>問12</td><td>第二種酸素欠乏危険作業</td><td><span class="badge badge-gold">やや頻出</span></td></tr>
+      <tr><td>問13</td><td>事務室の環境管理</td><td><span class="badge badge-navy">頻出</span></td></tr>
+      <tr><td>問14</td><td>建築物解体・石綿ばく露防止</td><td><span class="badge badge-navy">頻出</span></td></tr>
+      <tr><td>問15</td><td>じん肺法・粉じん障害防止規則</td><td><span class="badge badge-red">超頻出</span></td></tr>
+    </table>
+  </div>
+
+</div>
+
+<!-- ===== TAB 2: 出題テーマ ===== -->
+<div class="tab-content" id="tab-topics">
+
+  <div class="section">
+    <div class="section-title">① 安全衛生管理体制（最重要）</div>
+    <div class="card">
+      <div class="card-title">事業者・管理者の選任要件 <span class="badge badge-red">毎年出る</span></div>
+      <ul class="check-list">
+        <li class="important">衛生管理者：50人以上で選任義務。1000人超＋有害業務は専属必須</li>
+        <li class="important">産業医：50人以上で選任。1000人超（有害業務500人以上）で専属</li>
+        <li>衛生工学衛生管理者：有害業務500人以上の事業場で1名以上</li>
+        <li class="important">統括安全衛生管理者：業種・規模により選任（製造業1000人、建設業100人など）</li>
+        <li>安全衛生委員会：50人以上（条件あり）。調査審議事項の範囲を押さえる</li>
+        <li>衛生管理者の業務範囲：週1回の職場巡視（産業医は月1回→状況により2ヶ月に1回）</li>
+      </ul>
+    </div>
+    <div class="highlight-box">
+      <strong>紛らわしい数字</strong>
+      衛生管理者の人数：50〜200人→1人、201〜500人→2人、501〜1000人→3人、1001〜2000人→4人、2001〜3000人→5人、3001人超→6人
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">② 有機溶剤中毒予防規則</div>
+    <div class="card">
+      <div class="card-title">第1〜3種有機溶剤の区分と規制 <span class="badge badge-red">超頻出</span></div>
+      <ul class="check-list">
+        <li class="important">第1種（特に毒性強）：トリクロロエチレン等。屋内作業場で使用原則禁止に近い規制</li>
+        <li class="important">第2種（最多）：トルエン、キシレン、酢酸エチル等。作業環境測定・健診義務</li>
+        <li>第3種（比較的弱）：ガソリン、ミネラルスピリット等。一定条件下は規制緩和</li>
+        <li>作業環境測定：6ヶ月以内ごとに1回。管理区分Ⅲは直ちに改善措置</li>
+        <li class="important">特殊健診：6ヶ月以内ごとに1回（雇入時・配置転換時も）</li>
+        <li>局所排気装置の設置義務、有機溶剤作業主任者の選任義務</li>
+        <li>屋内作業場の送気マスク・有機ガス用防毒マスクの使用義務</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">③ 特定化学物質障害予防規則</div>
+    <div class="card">
+      <div class="card-title">第1〜3類物質の区分 <span class="badge badge-red">超頻出</span></div>
+      <ul class="check-list">
+        <li class="important">第1類：製造許可が必要（ベンジジン、ベータナフチルアミン等）</li>
+        <li class="important">第2類：作業環境測定・特殊健診・設備措置が義務（ベンゼン、クロム酸等）</li>
+        <li>第3類：特定の有機溶剤的取扱い（アンモニア、塩酸等）</li>
+        <li>特別管理物質：がん原性が確認された物質。特殊健診記録を30年保存</li>
+        <li>作業環境測定：6ヶ月以内ごとに1回（第1類・第2類）</li>
+        <li>特殊健診：6ヶ月以内ごとに1回（配置転換時・雇入時も）</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">④ じん肺法・粉じん障害防止規則</div>
+    <div class="card">
+      <div class="card-title">じん肺健康診断の種類 <span class="badge badge-red">超頻出</span></div>
+      <ul class="check-list">
+        <li class="important">就業時・定期（1〜3年）・定期外・離職時の4種類</li>
+        <li class="important">じん肺管理区分：1〜4（管理4は療養）。都道府県労働局長が決定</li>
+        <li>管理2・3→粉じん作業以外への転換義務（努力義務）</li>
+        <li>じん肺記録：7年間保存（特別管理物質は30年）</li>
+        <li>粉じん作業主任者の選任（岩石等の削岩・破砕等）</li>
+        <li>呼吸用保護具の使用義務（防じんマスクの種類）</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">⑤ 健康診断（安衛法）</div>
+    <div class="card">
+      <div class="card-title">健診の種類と実施義務 <span class="badge badge-red">超頻出</span></div>
+      <ul class="check-list">
+        <li class="important">一般健康診断：雇入時・定期（1年以内ごと）・特定業務従事者（6ヶ月）</li>
+        <li>特殊健康診断：有害業務従事者（有機溶剤、鉛、特化物、放射線、騒音等）</li>
+        <li class="important">健診結果記録の保存：5年間（特化物特別管理物質・じん肺：30年、電離：30年）</li>
+        <li>産業医への情報提供：全労働者の健診結果を遅滞なく提供</li>
+        <li>就業制限・要配慮判定時の産業医の意見聴取義務</li>
+        <li class="important">面接指導の実施要件：時間外労働80時間/月超え（高ストレス者含む）</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">⑥ その他の重要法令</div>
+
+    <div class="card">
+      <div class="card-title">鉛中毒予防規則</div>
+      <ul class="check-list">
+        <li>鉛業務：作業環境測定（1年以内ごと）、特殊健診（6ヶ月以内ごと）</li>
+        <li>血液中鉛・尿中デルタアミノレブリン酸（ALA）が健診の重要項目</li>
+        <li>女性・妊婦の鉛業務従事制限に注意</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="card-title">電離放射線障害防止規則</div>
+      <ul class="check-list">
+        <li class="important">実効線量限度：5mSv/年（3ヶ月5mSv）、女性は3ヶ月1.3mSv</li>
+        <li>放射線業務従事者：特殊健診（6ヶ月以内ごと）、記録は30年保存</li>
+        <li>管理区域の設定基準、防護措置</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="card-title">高気圧作業安全衛生規則・酸素欠乏症防止規則</div>
+      <ul class="check-list">
+        <li>高気圧作業主任者の選任義務</li>
+        <li>第2種酸素欠乏危険作業（硫化水素も危険）：酸欠・硫化水素危険作業主任者</li>
+        <li class="important">酸素欠乏：空気中酸素18%未満。硫化水素：10ppm超</li>
+        <li>作業開始前の酸素・硫化水素濃度測定義務</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="card-title">事務所衛生基準規則</div>
+      <ul class="check-list">
+        <li class="important">CO₂濃度：1000ppm以下（2ヶ月以内ごと測定）</li>
+        <li>気温：17〜28℃、相対湿度：40〜70%</li>
+        <li>照度：精密作業300lx以上、普通作業150lx以上、粗な作業70lx以上</li>
+        <li>石綿含有保温材を使用している場合の特別措置</li>
+      </ul>
+    </div>
+  </div>
+
+</div>
+
+<!-- ===== TAB 3: 覚えるべき重要事項 ===== -->
+<div class="tab-content" id="tab-points">
+
+  <div class="section">
+    <div class="section-title">絶対に覚える数字一覧</div>
+    <div class="memo">択一式で「正しくないもの」「誤っているもの」を選ぶ設問が多い。数字のひっかけに要注意。</div>
+
+    <div class="card">
+      <div class="card-title">👥 人数・規模の閾値</div>
+      <table class="exam-table">
+        <tr><th>人数</th><th>義務・資格</th></tr>
+        <tr><td>50人以上</td><td>衛生管理者・産業医の選任、衛生委員会の設置</td></tr>
+        <tr><td>500人以上（有害業務）</td><td>産業医の専属義務、衛生工学衛生管理者</td></tr>
+        <tr><td>1,000人以上</td><td>産業医の専属義務（一般）</td></tr>
+        <tr><td>1,000人以上（製造業）</td><td>統括安全衛生管理者の選任</td></tr>
+        <tr><td>100人以上（建設業）</td><td>統括安全衛生管理者の選任</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <div class="card-title">⏱ 期間・頻度</div>
+      <table class="exam-table">
+        <tr><th>業務</th><th>頻度</th></tr>
+        <tr><td>一般健康診断（定期）</td><td>1年以内ごとに1回</td></tr>
+        <tr><td>特殊健康診断（有機溶剤・鉛・特化物等）</td><td><strong>6ヶ月以内ごとに1回</strong></td></tr>
+        <tr><td>電離放射線健診</td><td>6ヶ月以内ごとに1回</td></tr>
+        <tr><td>作業環境測定（有機溶剤・特化物）</td><td><strong>6ヶ月以内ごとに1回</strong></td></tr>
+        <tr><td>作業環境測定（鉛）</td><td>1年以内ごとに1回</td></tr>
+        <tr><td>事務所のCO₂測定</td><td>2ヶ月以内ごとに1回</td></tr>
+        <tr><td>産業医の職場巡視</td><td>月1回（条件付きで2ヶ月に1回可）</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <div class="card-title">📁 記録保存期間</div>
+      <table class="exam-table">
+        <tr><th>書類</th><th>保存期間</th></tr>
+        <tr><td>一般健康診断結果</td><td>5年</td></tr>
+        <tr><td>特殊健康診断（一般）</td><td>5年</td></tr>
+        <tr><td>特別管理物質の特殊健診記録</td><td><strong>30年</strong></td></tr>
+        <tr><td>じん肺健診記録</td><td><strong>7年</strong>（管理区分決定は30年）</td></tr>
+        <tr><td>電離放射線健診記録</td><td><strong>30年</strong></td></tr>
+        <tr><td>作業環境測定記録（一般）</td><td>3年</td></tr>
+        <tr><td>作業環境測定記録（特化物特別管理）</td><td><strong>30年</strong></td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <div class="card-title">🌡 環境基準値</div>
+      <table class="exam-table">
+        <tr><th>項目</th><th>基準値</th></tr>
+        <tr><td>室内CO₂</td><td>1,000ppm以下</td></tr>
+        <tr><td>室温</td><td>17〜28℃</td></tr>
+        <tr><td>相対湿度</td><td>40〜70%</td></tr>
+        <tr><td>酸素欠乏の基準</td><td>空気中酸素濃度18%未満</td></tr>
+        <tr><td>硫化水素の許容基準</td><td>10ppm超（第2種作業）</td></tr>
+        <tr><td>放射線（実効線量限度）</td><td>5mSv/年（緊急：100mSv）</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">法令ごとの主任者・作業主任者まとめ</div>
+    <div class="card">
+      <ul class="check-list">
+        <li class="important">有機溶剤作業主任者（有機則）：有機溶剤業務の管理・指揮</li>
+        <li class="important">特定化学物質作業主任者（特化則）：第1・2類物質の取扱い業務</li>
+        <li class="important">鉛作業主任者（鉛則）：鉛業務の管理</li>
+        <li>四アルキル鉛等作業主任者：四アルキル鉛の取扱い</li>
+        <li>酸素欠乏・硫化水素危険作業主任者：第2種酸欠作業</li>
+        <li>高圧室内作業主任者（高圧則）：高気圧下での作業</li>
+        <li class="important">粉じん作業主任者（粉じん則・じん肺法）：粉じん発生業務</li>
+        <li>石綿作業主任者（石綿則）：石綿含有物の取扱い</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">ひっかけポイント TOP5</div>
+
+    <div class="highlight-box">
+      <strong>ひっかけ①</strong>
+      産業医の職場巡視は「毎月1回以上」が原則。産業医が事業者に所定の情報を提供した場合に限り「2ヶ月に1回以上」に変更可能。頻繁に「2週間に1回」「週1回」などの誤選択肢が登場。
+    </div>
+    <div class="highlight-box">
+      <strong>ひっかけ②</strong>
+      有機溶剤・特化物の作業環境測定と特殊健診はどちらも「6ヶ月以内ごと」。鉛は作業環境測定が「1年以内ごと」、特殊健診は「6ヶ月以内ごと」と異なる。混同しやすい。
+    </div>
+    <div class="highlight-box">
+      <strong>ひっかけ③</strong>
+      特化物の特別管理物質の健診記録は「30年保存」。通常の特殊健診記録（5年）との混同に注意。
+    </div>
+    <div class="highlight-box">
+      <strong>ひっかけ④</strong>
+      第1種有機溶剤は毒性が最強で最も規制が厳しい。問題文で「第3種は最も危険」などと言い換える誤選択肢が多い。
+    </div>
+    <div class="highlight-box">
+      <strong>ひっかけ⑤</strong>
+      酸素欠乏危険作業の第1種（酸欠のみ）と第2種（酸欠＋硫化水素）の違い。第2種のみ作業主任者が「酸素欠乏・硫化水素危険作業主任者」となる。
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">法令改正トレンド（近年の重要改正）</div>
+    <div class="card">
+      <ul class="check-list">
+        <li class="important">化学物質の自律的管理（2022〜2024年段階施行）：SDS交付義務拡大、リスクアセスメント義務化</li>
+        <li>産業医の権限強化（2019年改正）：産業医への情報提供義務、勧告権の強化</li>
+        <li>過重労働対策の強化：面接指導の対象拡大（月80時間超の時間外労働）</li>
+        <li class="important">ストレスチェック制度（2015年〜）：50人以上で義務。高ストレス者への面接指導</li>
+        <li>石綿障害予防規則の強化：解体工事での事前調査義務化、有資格者による調査義務</li>
+        <li>GHS・SDSの義務化拡大：表示・通知義務物質の大幅増加（2024年）</li>
+      </ul>
+    </div>
+  </div>
+
+</div>
+
+<!-- ===== TAB 4: 学習計画 ===== -->
+<div class="tab-content" id="tab-plan">
+
+  <div class="section">
+    <div class="section-title">推奨学習ロードマップ</div>
+    <div class="memo">産業医として実務経験ありの場合。試験は例年10月。6〜8月開始が標準。</div>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-period">PHASE 1｜6〜7月（2ヶ月）</div>
+        <div class="timeline-title">基礎固め：全体像の把握</div>
+        <div class="timeline-desc">
+          「わかるわかる！第一種衛生管理者試験」または「まずはこれ！！労働衛生コンサルタント筆記試験対策問題集」で体系を把握。
+          柳川先生サイトの各法令解説ページを通読。法令の構造（法→施行令→規則）の関係を意識する。
+          <br><br>
+          <span class="tag">推奨教材</span>
+          <span class="tag">衛管テキスト1冊</span>
+          <span class="tag">柳川サイト通読</span>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-period">PHASE 2｜8月（1ヶ月）</div>
+        <div class="timeline-title">過去問演習（最重要）</div>
+        <div class="timeline-desc">
+          柳川先生サイトで過去10年分の法令問題を解く。初見で9/15点を目標に。
+          間違えた問題の解説を必ず読み、原文条文を確認する。
+          数字・期間の一覧表を自分で作成してObsidianにまとめる。
+          <br><br>
+          <span class="tag">柳川サイト過去問10年分</span>
+          <span class="tag">Obsidianで数字まとめ</span>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-period">PHASE 3｜9月（1ヶ月）</div>
+        <div class="timeline-title">弱点補強＋法令改正確認</div>
+        <div class="timeline-desc">
+          正答率の低いテーマを重点的に再学習。
+          近年の改正（化学物質自律管理、産業医権限強化等）は最新情報を確認。
+          「労働衛生のしおり」最新版で統計値・指針も確認（口述対策兼）。
+          <br><br>
+          <span class="tag">労働衛生のしおり（中災防）</span>
+          <span class="tag">厚労省ホームページ確認</span>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-period">PHASE 4｜試験3週間前〜</div>
+        <div class="timeline-title">直前確認＋時間内演習</div>
+        <div class="timeline-desc">
+          60分で15問を解く本番形式の練習を繰り返す（所要時間35〜40分が目安）。
+          重要数字・ひっかけポイントを最終確認。
+          電卓持込可だが、法令問題では通常不要（労衛工学選択者向け）。
+          <br><br>
+          <span class="tag">本番形式練習</span>
+          <span class="tag">数字一覧の最終確認</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">推奨教材リスト</div>
+    <div class="card">
+      <div class="card-title">📚 必須教材</div>
+      <ul class="check-list">
+        <li class="important">柳川先生サイト(osh-management.com)：過去問10年分の解説が無料。最重要リソース</li>
+        <li class="important">まずはこれ！！労働衛生コンサルタント筆記試験対策問題集（最新年度版）</li>
+        <li class="important">労働衛生のしおり（中央労働災害防止協会・毎年最新版）：口述にも必須</li>
+        <li>わかるわかる！第一種衛生管理者試験：基礎固めに最適</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">📚 補助教材</div>
+      <ul class="check-list">
+        <li>衛生管理（第一種用・下巻）中災防：法令条文確認に</li>
+        <li>日本労働安全衛生コンサルタント会の公式問題集（詳細解説付き）</li>
+        <li>厚労省HPの改正法令・通達（最新情報確認用）</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Obsidianでの管理方法（推奨）</div>
+    <div class="highlight-box navy">
+      <strong>活用方法</strong>
+      法令別にノートを作成（安衛法本法、有機則、特化則、鉛則…）。数字・期間は別ノートにまとめてタグ付け。過去問で間違えた問題は「❌要復習」タグで管理。試験1週間前に❌タグだけ集中復習。
+    </div>
+  </div>
+
+</div>
+
+<!-- ===== TAB 5: 口述対策 ===== -->
+<div class="tab-content" id="tab-oral">
+
+  <div class="section">
+    <div class="section-title">口述試験の基本情報</div>
+    <div class="grid-2">
+      <div class="stat-box">
+        <div class="stat-num">3人</div>
+        <div class="stat-label">試験官（各々から質問）</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">60%</div>
+        <div class="stat-label">口述合格率（近年低下傾向）</div>
+      </div>
+    </div>
+
+    <div class="highlight-box">
+      <strong>評価のポイント</strong>
+      4段階評価で上位2ランクが合格。単なる知識の暗記でなく「労働衛生コンサルタントとして現場で適切に指導できる人物か」が問われる。実務経験に基づいた具体的な回答が評価される。
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">頻出の質問テーマ</div>
+
+    <div class="card">
+      <div class="card-title">必ず聞かれる冒頭質問</div>
+      <ul class="check-list">
+        <li class="important">「経歴と受験動機を教えてください」（ほぼ100%出る。1分で話す準備）</li>
+        <li>「労働衛生コンサルタントとしてどのような活動をしたいですか」</li>
+        <li>「現在の産業医活動の内容を教えてください」</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="card-title">有害業務・法令系（主に3管理）<span class="badge badge-red">深掘りされやすい</span></div>
+      <ul class="check-list">
+        <li class="important">有機溶剤・特化物の作業管理（局排設置、保護具選択）</li>
+        <li>作業環境測定の評価（管理区分Ⅰ〜Ⅲ、A・B測定の使い分け）</li>
+        <li class="important">リスクアセスメントの実施方法（手順、結果の活用）</li>
+        <li>じん肺・アスベスト対策の実務</li>
+        <li>特殊健診の実施・事後措置の流れ</li>
+        <li class="important">熱中症予防（WBGT、管理方法、救急対応）</li>
+        <li>騒音対策・振動対策</li>
+        <li>電離放射線の防護（時間・距離・遮蔽）</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="card-title">産業保健・メンタルヘルス系</div>
+      <ul class="check-list">
+        <li class="important">ストレスチェック制度の運用（実施方法・高ストレス者対応・集団分析）</li>
+        <li>メンタルヘルス4つのケア</li>
+        <li>過重労働・面接指導の実施要件と手順</li>
+        <li>職場復帰支援（復職プログラムの手引き）</li>
+        <li class="important">産業医の意見書の書き方・就業制限判断</li>
+        <li>健康診断の事後措置（保健指導、就業上の措置）</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="card-title">安全衛生管理体制・OSHMS</div>
+      <ul class="check-list">
+        <li>労働安全衛生マネジメントシステム（PDCAサイクル）</li>
+        <li>衛生委員会の運営（調査審議事項、産業医の役割）</li>
+        <li>コンサルタントとしての事業場診断・指導の進め方</li>
+        <li class="important">近年の統計（労働災害件数・業務上疾病の傾向）</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">想定Q&A（としし先生向け）</div>
+    <div class="memo">産業医として実務経験があるので、具体的なエピソードを交えて答えることが高評価につながる。</div>
+
+    <div class="qa-item" onclick="toggleQA(this)">
+      <div class="qa-q">「産業医としての経歴と受験動機を教えてください」</div>
+      <div class="qa-a">
+        横浜を拠点に産業医法人を運営し、約30社の嘱託産業医として従事しています。日々の実務では健康診断の事後措置、メンタルヘルス面談、職場巡視を中心に行っています。労働衛生コンサルタント資格を取得することで、法令に基づく高度な診断・指導能力を体系的に身につけ、50人未満の小規模事業場や特殊有害業務を持つ事業場へより専門的な支援ができると考え、受験を決意しました。
+      </div>
+    </div>
+
+    <div class="qa-item" onclick="toggleQA(this)">
+      <div class="qa-q">「有機溶剤業務のリスクアセスメントをどのように行いますか？」</div>
+      <div class="qa-a">
+        まず使用している有機溶剤の種類（第1〜3種）を確認し、SDS（安全データシート）で有害性情報を把握します。次に使用量・作業頻度・局所排気装置の有無などのばく露状況を評価します。厚労省のコントロールバンディング等のツールも活用し、リスクレベルを判定。高リスクと評価された場合は、工学的対策（局排強化）→作業管理（作業時間短縮）→保護具の順で優先対策を提案します。結果は衛生委員会に報告し、PDCA管理を行います。
+      </div>
+    </div>
+
+    <div class="qa-item" onclick="toggleQA(this)">
+      <div class="qa-q">「ストレスチェック制度の高ストレス者への対応を説明してください」</div>
+      <div class="qa-a">
+        高ストレス者と判定された労働者には、まず本人から面接指導の申出を促します。本人の申出があれば産業医が面接指導を実施し、就業上の措置の必要性を判断します。面接結果は事業者に意見書で報告しますが、個人情報保護の観点から必要最小限の情報にとどめます。集団分析結果は職場環境改善に活用し、衛生委員会で審議します。申出がない高ストレス者への対応については、直接の勧奨は難しいため、相談窓口の周知や職場環境改善による間接的アプローチが重要です。
+      </div>
+    </div>
+
+    <div class="qa-item" onclick="toggleQA(this)">
+      <div class="qa-q">「作業環境測定の管理区分Ⅲになった場合、どう対応しますか？」</div>
+      <div class="qa-a">
+        管理区分Ⅲは直ちに施設・設備や作業工程・作業方法の改善が義務づけられています。事業者は改善措置を講じるとともに、労働者に有効な呼吸用保護具を使用させる必要があります。産業医としては、改善計画の策定を支援し、改善が完了するまでの間は適切な保護具（防毒マスクのフィルター選定等）の使用を指導します。また、当該労働者に対する健康診断の実施状況も確認し、ばく露による健康影響の早期発見に努めます。改善後に再測定を行い、管理区分の改善を確認します。
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">口述対策の学習方法</div>
+    <div class="card">
+      <ul class="check-list">
+        <li class="important">「労働衛生のしおり」（中災防）を通読・暗記：試験官がこれを見ながら出題すると言われる</li>
+        <li>日本労働安全衛生コンサルタント会の口述試験受験準備講習会への参加（11月頃）</li>
+        <li class="important">音声で答える練習を声に出してする（試験2週間前から）</li>
+        <li>Amazonで購入できる再現口述試験問題集の活用</li>
+        <li>ChatGPT/Claude等を使って試験官役に質問してもらう練習も有効</li>
+        <li>実務のエピソードを3〜5つ準備：具体例で答える練習</li>
+        <li class="important">「わかりません」ではなく「手元に確認できる情報がないので持ち帰って調べます」と冷静に答える</li>
+      </ul>
+    </div>
+
+    <div class="highlight-box gold">
+      <strong>としし先生への特記事項</strong>
+      フリーランス産業医として30社の実務経験は口述試験で大きな強み。「50人未満も含む多様な規模の事業場を担当している」「仲介会社経由で多業種に対応」という点は、コンサルタントとしての視野の広さをアピールできる材料です。実際に遭遇したメンタルヘルス事例や有害業務対応の経験を具体的なエピソードとして準備しておくと高評価に繋がります。
+    </div>
+  </div>
+
+</div>
+
+<div class="back-top">
+  <button onclick="window.scrollTo({top:0,behavior:'smooth'})" style="background:var(--navy);color:white;border:none;padding:8px 20px;border-radius:20px;cursor:pointer;font-size:12px;font-family:inherit;">↑ トップへ</button>
+  <div style="margin-top:8px;color:var(--text-sub)">参考：osh-management.com（柳川先生サイト）2021年試験問題解説</div>
+</div>
+
+</main>
+
+<script>
+function switchTab(id, btn) {
+  document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('tab-' + id).classList.add('active');
+  btn.classList.add('active');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
+
+function toggleQA(el) {
+  el.classList.toggle('open');
+}
+</script>
+
+</body>
+</html>
